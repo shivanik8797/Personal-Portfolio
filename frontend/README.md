@@ -1,6 +1,6 @@
 # Shivani Kumari — Personal Portfolio / Frontend
 
-A React + Vite frontend with Premium Interactive Editorial styling, Refined Lavender Intelligence colors, responsive bento layouts, a lazy-loaded 3D workspace, dark/light modes, live GitHub repositories, project details, resume, contact, and an API-connected private admin interface.
+A React + Vite frontend with Immersive Cinematic Editorial V2 styling, Obsidian Lavender colors, a portrait-led hero and cinematic product layouts, a lazy-loaded 3D workspace, dark/light modes, live GitHub repositories, project details, resume, contact, and an API-connected private admin interface.
 
 ## Local setup (Windows PowerShell)
 
@@ -22,14 +22,9 @@ npm run preview
 
 ## Personal content and assets
 
-The owner's confirmed name, GitHub username and LinkedIn URL are included. The initial headline and bio are draft copy that can be edited in `src/data/portfolio.js` or the connected admin profile. No fictitious academic records, certificates, metrics, resume, or screenshots are bundled. Add verified files to:
+The complete personalized content is in `src/data/personal-content.json`. Included: six major projects in this order: SmartStock AI, BillBuddy, Artisan AI, Crisis Connect, AgriNexus and GlitchLens AI, 31 actual project screenshots across four projects, 20 distinct certificate images, a selected portrait and the latest public resume copy. Screenshots have been cropped and visible contact information and precise coordinates masked. Inspect the public assets before publishing. The latest resume lists Class 12 as 78%, which differs from an earlier 74.3% value; confirm before publishing. Crisis Connect is a locally demonstrated prototype, with no source or live URL supplied. AgriNexus and GlitchLens AI use illustrative project graphics rather than invented screenshots. The GitHub contribution history is linked to GitHub, not reproduced as a heatmap. The live GitHub repository list is fetched separately from the curated showcase.
 
-- `public/images/profile/` — actual portrait, e.g. `profile.jpg`
-- `public/images/projects/` — actual project screenshots
-- `public/images/certificates/` — actual certificates
-- `public/resume/` — actual resume PDF
-
-Once the backend is connected, set the corresponding paths in Admin (e.g. `/images/profile/profile.jpg` and `/resume/resume.pdf`). For a quick local preview, set the profile fields in `src/data/portfolio.js`. The project cards show explicitly illustrative repository graphics until real screenshots are supplied. GitHub repository descriptions, primary languages, topics and stars come from the public GitHub API (first 100 recently updated repositories, excluding forks/archived repositories); rate limits and network errors are handled. When live data is unavailable, a minimal repository index based on previously identified names is displayed; confirm these links before publishing. The contribution history is linked to GitHub, not reproduced as a heatmap.
+The backend must seed its data from `src/data/personal-content.json` to preserve the project order and gallery fields. The API contract includes `displayOrder`, `ownership` and `screenshots`. `src/data/project-captions.json` provides descriptive captions for the included images.
 
 ## Backend integration
 
@@ -41,4 +36,10 @@ Use Vercel with root directory `frontend`, build command `npm run build`, output
 
 ## Source verification
 
-44 JavaScript/JSX files and three stylesheets were parsed successfully and local imports were checked. Dependency installation, production bundling, browser rendering and performance testing could not be completed in the creation environment because the npm registry was unreachable. Run the commands above locally. A design score of 9.5+ is a quality target, not a verified result.
+The consolidated source and all local public asset paths have been checked. Dependency installation, production bundling, browser rendering, and accessibility/performance testing must be completed locally. The design rating remains an unverified quality target. Review the public screenshots and resume for privacy before committing to a public repository.
+
+## V2 design and review
+
+The public homepage now places a real portrait and a lazy 3D workspace in the hero, followed by live counts from the content data, a project-first showcase, and editorial biography. Six project identities use real images or explicitly labeled concept graphics. Skills use local text marks rather than remote logo dependencies. Reduced-motion preferences and small-screen fallbacks avoid unnecessary 3D work. The 3D model is a procedural laptop, not a photorealistic external asset. Existing routes, admin functions and API contract are retained.
+
+Local acceptance: run the production build, check widths of 360, 768 and 1440 pixels in both themes; test keyboard focus, gallery dialogs, mobile navigation, resume download, project links and contact error/success behavior with the backend connected. Run Lighthouse in the production preview, aiming for performance 90+, accessibility 95+ and SEO 95+. These are targets, not achieved test results.

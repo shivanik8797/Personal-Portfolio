@@ -1,17 +1,17 @@
 :root {
   color-scheme: dark;
-  --bg: #0d0d12;
-  --surface: #181820;
+  --bg: #08080d;
+  --surface: #14141e;
   --surface-raised: #21212b;
   --accent: #b5a1fd;
-  --accent-secondary: #d8b4fe;
-  --text: #f2f0eb;
+  --accent-secondary: #d8c6ff;
+  --text: #f4f1eb;
   --muted: #a7a4b5;
   --border: #30303d;
   --success: #86ddb5;
   --error: #f4a6ad;
   --on-accent: #171321;
-  --glass: rgba(24,24,32,.88);
+  --glass: rgba(20,20,30,.88);
   --shadow: 0 18px 60px rgba(0,0,0,.22);
   --font-heading: 'Space Grotesk', 'Segoe UI', sans-serif;
   --font-body: 'Inter', 'Segoe UI', sans-serif;

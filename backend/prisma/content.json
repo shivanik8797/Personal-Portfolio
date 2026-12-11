@@ -1,0 +1,620 @@
+{
+  "profile": {
+    "name": "Shivani Kumari",
+    "headline": "Full-Stack Developer | Aspiring AI/ML Engineer",
+    "bio": "I build intelligent, user-centric web applications and explore how AI can solve real-world problems. Currently pursuing a B.Tech in Computer Science and Engineering (AI & ML).",
+    "about": "I am a third-year engineering student interested in artificial intelligence, generative AI, full-stack development and thoughtful UI/UX. I enjoy turning ideas into practical software, collaborating on technical projects and continuously improving my problem-solving skills.",
+    "location": "Delhi, India",
+    "availability": "Open to AI/ML, generative AI, full-stack, software and frontend development internships, freelance projects, research collaboration and hackathons.",
+    "githubUrl": "https://github.com/shivanik8797",
+    "linkedinUrl": "https://www.linkedin.com/in/shivani-kumari-142035388",
+    "email": "shivanik8797@gmail.com",
+    "photoUrl": "/images/profile/shivani-kumari.webp",
+    "resumeUrl": "/resume/Shivani-Kumari-Resume.pdf"
+  },
+  "projects": [
+    {
+      "id": "project-1",
+      "slug": "smartstock",
+      "title": "SmartStock AI",
+      "description": "AI-powered retail management platform for inventory, billing and sales analytics.",
+      "category": "Full-stack / AI",
+      "technologies": [
+        "React",
+        "Node.js",
+        "Python",
+        "PostgreSQL",
+        "Prisma"
+      ],
+      "githubUrl": "https://github.com/shivanik8797/SmartStock",
+      "liveUrl": "https://smart-stock-lake.vercel.app/",
+      "imageUrl": "/images/projects/smartstock/01.webp",
+      "featured": true,
+      "problem": "Retail businesses need a single workspace to manage inventory, sales, billing and customer balances.",
+      "solution": "Multi-shop workspaces, product catalogue, billing, customer Khata, calendar reminders and AI business insights. Demand forecasts require sufficient recorded sales history; push delivery is not claimed as complete.",
+      "contribution": "Independently developed this project.",
+      "architecture": "React frontend, Node.js backend, Python listed in the resume, PostgreSQL and Prisma.",
+      "outcome": "",
+      "screenshots": [
+        "/images/projects/smartstock/01.webp",
+        "/images/projects/smartstock/02.webp",
+        "/images/projects/smartstock/03.webp",
+        "/images/projects/smartstock/04.webp",
+        "/images/projects/smartstock/05.webp",
+        "/images/projects/smartstock/06.webp",
+        "/images/projects/smartstock/07.webp",
+        "/images/projects/smartstock/08.webp",
+        "/images/projects/smartstock/09.webp",
+        "/images/projects/smartstock/10.webp"
+      ],
+      "ownership": "Independent project",
+      "displayOrder": "1"
+    },
+    {
+      "id": "project-2",
+      "slug": "bill-buddy",
+      "title": "BillBuddy",
+      "description": "Full-stack invoicing platform for freelancers and small businesses.",
+      "category": "Full-stack",
+      "technologies": [
+        "React",
+        "Node.js",
+        "Express.js",
+        "SQLite",
+        "PDFKit"
+      ],
+      "githubUrl": "https://github.com/shivanik8797/Bill-Buddy",
+      "liveUrl": "https://bill-buddy-eight-mu.vercel.app/",
+      "imageUrl": "/images/projects/bill-buddy/01.webp",
+      "featured": true,
+      "problem": "Freelancers and small businesses need a streamlined way to create invoices and track payments.",
+      "solution": "Customer and product management, invoice creation, automatic tax calculations, four invoice templates, PDF export and payment tracking.",
+      "contribution": "Independently developed this project.",
+      "architecture": "React, Node.js, Express.js, SQLite and PDFKit, as listed in the resume.",
+      "outcome": "",
+      "screenshots": [
+        "/images/projects/bill-buddy/01.webp",
+        "/images/projects/bill-buddy/02.webp",
+        "/images/projects/bill-buddy/03.webp",
+        "/images/projects/bill-buddy/04.webp",
+        "/images/projects/bill-buddy/05.webp",
+        "/images/projects/bill-buddy/06.webp",
+        "/images/projects/bill-buddy/07.webp",
+        "/images/projects/bill-buddy/08.webp"
+      ],
+      "ownership": "Independent project",
+      "displayOrder": "2"
+    },
+    {
+      "id": "project-3",
+      "slug": "artisan-ai",
+      "title": "Artisan AI",
+      "description": "AI-assisted marketplace for artisans, also presented as Karigar AI.",
+      "category": "Full-stack / AI",
+      "technologies": [],
+      "githubUrl": "https://github.com/Shivank247/ARTISAN-AI",
+      "liveUrl": "https://artisan-ai-xi.vercel.app/",
+      "imageUrl": "/images/projects/artisan-ai/05.webp",
+      "featured": true,
+      "problem": "Local artisans may face language and technical barriers when listing products online.",
+      "solution": "Multilingual onboarding, artisan profiles, photo-to-catalogue and voice-assisted product listing concepts, with AI search and pricing contributions.",
+      "contribution": "Collaborative project: AI Search & Pricing Contributor; contributed to product descriptions and tags, pricing recommendations, natural-language search and multilingual functionality.",
+      "architecture": "",
+      "outcome": "",
+      "screenshots": [
+        "/images/projects/artisan-ai/01.webp",
+        "/images/projects/artisan-ai/02.webp",
+        "/images/projects/artisan-ai/03.webp",
+        "/images/projects/artisan-ai/04.webp",
+        "/images/projects/artisan-ai/05.webp"
+      ],
+      "ownership": "Collaborative project",
+      "displayOrder": "3"
+    },
+    {
+      "id": "project-6",
+      "slug": "crisis-connect",
+      "title": "Crisis Connect",
+      "description": "Emergency coordination network designed to centralize incident monitoring, rapid alerts, response teams and resource management in a unified command center.",
+      "category": "Emergency management",
+      "technologies": [],
+      "githubUrl": "",
+      "liveUrl": "",
+      "imageUrl": "/images/projects/crisis-connect/01.webp",
+      "featured": true,
+      "problem": "Emergency coordination requires a clear view of incidents, available teams and resources.",
+      "solution": "A command-center interface with incident priorities, rapid alerts, incident map, response-team assignment, resource tracking and operations feed.",
+      "contribution": "Independently developed this project.",
+      "architecture": "",
+      "outcome": "Locally demonstrated prototype; real emergency-service integration and production readiness have not been verified.",
+      "screenshots": [
+        "/images/projects/crisis-connect/01.webp",
+        "/images/projects/crisis-connect/02.webp",
+        "/images/projects/crisis-connect/03.webp",
+        "/images/projects/crisis-connect/04.webp",
+        "/images/projects/crisis-connect/05.webp",
+        "/images/projects/crisis-connect/06.webp",
+        "/images/projects/crisis-connect/07.webp",
+        "/images/projects/crisis-connect/08.webp"
+      ],
+      "ownership": "Independent project",
+      "displayOrder": "4"
+    },
+    {
+      "id": "project-4",
+      "slug": "agrinexus",
+      "title": "AgriNexus",
+      "description": "AI-powered agricultural supply chain intelligence platform designed for real-time mandi price analysis, market comparison and supply chain optimization.",
+      "category": "AI / Agriculture",
+      "technologies": [],
+      "githubUrl": "https://github.com/shivanik8797/Agrinexus",
+      "liveUrl": "",
+      "imageUrl": "",
+      "featured": true,
+      "problem": "Agricultural market information is fragmented across mandis.",
+      "solution": "Designed for mandi price analysis, market comparison and supply-chain intelligence.",
+      "contribution": "Independently developed this project.",
+      "architecture": "",
+      "outcome": "",
+      "ownership": "Independent project",
+      "screenshots": [],
+      "displayOrder": "5"
+    },
+    {
+      "id": "project-5",
+      "slug": "glitchlens-ai",
+      "title": "GlitchLens AI",
+      "description": "Business intelligence MVP designed to detect payment and workflow anomalies.",
+      "category": "AI",
+      "technologies": [
+        "React",
+        "Python",
+        "FastAPI",
+        "Supabase"
+      ],
+      "githubUrl": "https://github.com/shivanik8797/GlitchLens-AI",
+      "liveUrl": "",
+      "imageUrl": "",
+      "featured": true,
+      "problem": "Payment and workflow anomalies can be difficult to identify in business records.",
+      "solution": "Uses CSV analysis, anomaly scoring and corrective action recommendations.",
+      "contribution": "Independently developed this project.",
+      "architecture": "React frontend, Python and FastAPI backend, Supabase.",
+      "outcome": "",
+      "ownership": "Independent project",
+      "screenshots": [],
+      "displayOrder": "6"
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-1",
+      "name": "Python",
+      "category": "Programming languages"
+    },
+    {
+      "id": "skill-2",
+      "name": "Java",
+      "category": "Programming languages"
+    },
+    {
+      "id": "skill-3",
+      "name": "C",
+      "category": "Programming languages"
+    },
+    {
+      "id": "skill-4",
+      "name": "HTML5",
+      "category": "Frontend"
+    },
+    {
+      "id": "skill-5",
+      "name": "CSS3",
+      "category": "Frontend"
+    },
+    {
+      "id": "skill-6",
+      "name": "JavaScript",
+      "category": "Frontend"
+    },
+    {
+      "id": "skill-7",
+      "name": "React.js",
+      "category": "Frontend"
+    },
+    {
+      "id": "skill-8",
+      "name": "Tailwind CSS",
+      "category": "Frontend"
+    },
+    {
+      "id": "skill-9",
+      "name": "Vite",
+      "category": "Frontend"
+    },
+    {
+      "id": "skill-10",
+      "name": "Node.js",
+      "category": "Backend"
+    },
+    {
+      "id": "skill-11",
+      "name": "Express.js",
+      "category": "Backend"
+    },
+    {
+      "id": "skill-12",
+      "name": "REST APIs",
+      "category": "Backend"
+    },
+    {
+      "id": "skill-13",
+      "name": "MongoDB",
+      "category": "Databases & platforms"
+    },
+    {
+      "id": "skill-14",
+      "name": "PostgreSQL",
+      "category": "Databases & platforms"
+    },
+    {
+      "id": "skill-15",
+      "name": "Neon",
+      "category": "Databases & platforms"
+    },
+    {
+      "id": "skill-16",
+      "name": "SQLite",
+      "category": "Databases & platforms"
+    },
+    {
+      "id": "skill-17",
+      "name": "Supabase",
+      "category": "Databases & platforms"
+    },
+    {
+      "id": "skill-18",
+      "name": "AI fundamentals",
+      "category": "AI & machine learning"
+    },
+    {
+      "id": "skill-19",
+      "name": "Machine learning fundamentals",
+      "category": "AI & machine learning"
+    },
+    {
+      "id": "skill-20",
+      "name": "Generative AI",
+      "category": "AI & machine learning"
+    },
+    {
+      "id": "skill-21",
+      "name": "Prompt engineering",
+      "category": "AI & machine learning"
+    },
+    {
+      "id": "skill-22",
+      "name": "AI API integration",
+      "category": "AI & machine learning"
+    },
+    {
+      "id": "skill-23",
+      "name": "NumPy",
+      "category": "AI & machine learning"
+    },
+    {
+      "id": "skill-24",
+      "name": "Pandas",
+      "category": "AI & machine learning"
+    },
+    {
+      "id": "skill-25",
+      "name": "Git",
+      "category": "Developer tools"
+    },
+    {
+      "id": "skill-26",
+      "name": "GitHub",
+      "category": "Developer tools"
+    },
+    {
+      "id": "skill-27",
+      "name": "VS Code",
+      "category": "Developer tools"
+    },
+    {
+      "id": "skill-28",
+      "name": "Prisma ORM",
+      "category": "Developer tools"
+    },
+    {
+      "id": "skill-29",
+      "name": "Data structures and algorithms",
+      "category": "Engineering practices"
+    },
+    {
+      "id": "skill-30",
+      "name": "Responsive web development",
+      "category": "Engineering practices"
+    },
+    {
+      "id": "skill-31",
+      "name": "UI/UX design",
+      "category": "Engineering practices"
+    },
+    {
+      "id": "skill-32",
+      "name": "API integration",
+      "category": "Engineering practices"
+    },
+    {
+      "id": "skill-33",
+      "name": "Problem solving",
+      "category": "Engineering practices"
+    },
+    {
+      "id": "skill-34",
+      "name": "Database management",
+      "category": "Engineering practices"
+    },
+    {
+      "id": "skill-35",
+      "name": "Team collaboration",
+      "category": "Engineering practices"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-1",
+      "title": "AI/ML and Full-Stack Developer",
+      "organization": "Academic & independent projects",
+      "startDate": "Academic journey",
+      "endDate": "Present",
+      "description": "Developing AI-powered and full-stack applications, working with frontend technologies, backend APIs, databases and AI integrations, and contributing to collaborative design, implementation, integration and testing."
+    },
+    {
+      "id": "exp-2",
+      "title": "AI Search and Pricing Contributor",
+      "organization": "Artisan AI",
+      "startDate": "",
+      "endDate": "",
+      "description": "Contributed to AI-generated product descriptions and tags, intelligent pricing recommendations, natural-language product search and multilingual marketplace functionality."
+    },
+    {
+      "id": "exp-3",
+      "title": "Team Leader",
+      "organization": "Stalwart Coders",
+      "startDate": "",
+      "endDate": "",
+      "description": "Led a collaborative technical project as team leader."
+    },
+    {
+      "id": "exp-4",
+      "title": "Hackathon Volunteer",
+      "organization": "ROBOFORGE · MSIT, New Delhi",
+      "startDate": "",
+      "endDate": "",
+      "description": "Supported teamwork, event coordination and operations during the hackathon."
+    },
+    {
+      "id": "exp-5",
+      "title": "Technical event participation",
+      "organization": "Code Mania · Sharda University | Ideathon 1.0 · Lloyd College of Engineering",
+      "startDate": "",
+      "endDate": "",
+      "description": "Participated in Code Mania and Ideathon 1.0."
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "title": "B.Tech — Computer Science and Engineering (AI & ML)",
+      "institution": "Mahatma Gandhi Mission's College of Engineering and Technology",
+      "startDate": "",
+      "endDate": "Expected 2028",
+      "description": "AKTU · Third year · Fifth semester · CGPA: 7.9."
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert-13",
+      "title": "CODE MANIA 2026 — Gaming + AI Hackathon",
+      "issuer": "Sharda University",
+      "type": "Participation",
+      "description": "",
+      "date": "",
+      "credentialUrl": "",
+      "imageUrl": "/images/certificates/code-mania.webp"
+    },
+    {
+      "id": "cert-15",
+      "title": "Bharatiya Antariksh Hackathon 2026",
+      "issuer": "ISRO · Hack2skill",
+      "type": "Participation",
+      "description": "Successful idea submission; supplied image is a cropped screenshot.",
+      "date": "",
+      "credentialUrl": "",
+      "imageUrl": "/images/certificates/bharatiya-antariksh.webp"
+    },
+    {
+      "id": "cert-14",
+      "title": "SETU 2026",
+      "issuer": "Forge Realm",
+      "type": "Participation",
+      "description": "Team: Stalwart Coders",
+      "date": "",
+      "credentialUrl": "",
+      "imageUrl": "/images/certificates/setu.webp"
+    },
+    {
+      "id": "cert-07",
+      "title": "ROBOFORGE Hackathon — Volunteering",
+      "issuer": "e-Yantra, MSIT",
+      "type": "Volunteering recognition",
+      "description": "",
+      "date": "",
+      "imageUrl": "/images/certificates/roboforge-volunteer.webp",
+      "credentialUrl": ""
+    },
+    {
+      "id": "cert-11",
+      "title": "ROBOFORGE Hackathon",
+      "issuer": "Maharaja Surajmal Institute of Technology (MSIT), New Delhi",
+      "type": "Participation",
+      "description": "Team: Stalwart Coders · Platform: Unstop",
+      "date": "",
+      "imageUrl": "/images/certificates/roboforge.webp",
+      "credentialUrl": ""
+    },
+    {
+      "id": "cert-16",
+      "title": "Claude AI Quiz Challenge",
+      "issuer": "Nexus Spring of Code (NSoC)",
+      "type": "Participation",
+      "description": "Certificate of Achievement for participation; in association with Adaption AI and .xyz.",
+      "date": "",
+      "credentialUrl": "",
+      "imageUrl": "/images/certificates/claude-ai-quiz.webp"
+    },
+    {
+      "id": "cert-20",
+      "title": "The Corporate Glitch ’26 — Delhi Edition",
+      "issuer": "Builders Hub",
+      "type": "Participation",
+      "description": "National-level hackathon participation as Team Stalwart Coders.",
+      "date": "",
+      "credentialUrl": "",
+      "imageUrl": "/images/certificates/corporate-glitch.webp"
+    },
+    {
+      "id": "cert-17",
+      "title": "HIERROCTF 2026 — CTF Competition",
+      "issuer": "MITCOM · HierroShield Pvt. Ltd.",
+      "type": "Participation",
+      "description": "Event: 20 November 2026",
+      "date": "",
+      "credentialUrl": "",
+      "imageUrl": "/images/certificates/hierroctf.webp"
+    },
+    {
+      "id": "cert-18",
+      "title": "EinoHacks 2026",
+      "issuer": "AltairX Tech",
+      "type": "Participation",
+      "description": "Event: 22–23 November 2026",
+      "date": "",
+      "credentialUrl": "",
+      "imageUrl": "/images/certificates/einohacks.webp"
+    },
+    {
+      "id": "cert-19",
+      "title": "Bharat Udyam HackVerse 36",
+      "issuer": "GL Bajaj Institute of Technology and Management",
+      "type": "Participation",
+      "description": "Team: Stalwart Coders · Issued 15 November 2026",
+      "date": "",
+      "credentialUrl": "",
+      "imageUrl": "/images/certificates/bharat-udyam.webp"
+    },
+    {
+      "id": "cert-10",
+      "title": "APJ-RAISE Research Assessment 2026",
+      "issuer": "APJ Research Alliance for Innovation, Science and Education",
+      "type": "Research registration",
+      "description": "Assessment period: 10–30 November 2026 · Certificate ID: APJ-C-2026-00423",
+      "date": "2 December 2026",
+      "imageUrl": "/images/certificates/apj-raise.webp",
+      "credentialUrl": "https://apjraise.org/verify"
+    },
+    {
+      "id": "cert-12",
+      "title": "Catalyst — Solo AI Hackathon",
+      "issuer": "Makers Need More (MnM)",
+      "type": "Participation",
+      "description": "Platform: Unstop",
+      "date": "",
+      "imageUrl": "/images/certificates/catalyst.webp",
+      "credentialUrl": ""
+    },
+    {
+      "id": "cert-08",
+      "title": "One Who Codes 2026 — A Portfolio Challenge",
+      "issuer": "Acadable",
+      "type": "Participation",
+      "description": "Platform: Unstop",
+      "date": "",
+      "imageUrl": "/images/certificates/one-who-codes.webp",
+      "credentialUrl": ""
+    },
+    {
+      "id": "cert-04",
+      "title": "Synapase 3.0",
+      "issuer": "Kalindi College, University of Delhi",
+      "type": "Participation",
+      "description": "Platform: Unstop",
+      "date": "",
+      "imageUrl": "/images/certificates/synapase.webp",
+      "credentialUrl": ""
+    },
+    {
+      "id": "cert-09",
+      "title": "Synapase 3.0 — Online PPT Submission",
+      "issuer": "Kalindi College, University of Delhi",
+      "type": "Participation",
+      "description": "Platform: Unstop",
+      "date": "",
+      "imageUrl": "/images/certificates/synapase-ppt.webp",
+      "credentialUrl": ""
+    },
+    {
+      "id": "cert-05",
+      "title": "Aayam — Case Study Competition",
+      "issuer": "NIT Agartala",
+      "type": "Participation",
+      "description": "Platform: Unstop",
+      "date": "",
+      "imageUrl": "/images/certificates/aayam.webp",
+      "credentialUrl": ""
+    },
+    {
+      "id": "cert-06",
+      "title": "INNOVATE INDIA — Hackathon 2026",
+      "issuer": "DevHarbour",
+      "type": "Participation",
+      "description": "Round: Innovation Ideation & PPT Submission · Platform: Unstop",
+      "date": "",
+      "imageUrl": "/images/certificates/innovate-india.webp",
+      "credentialUrl": ""
+    },
+    {
+      "id": "cert-03",
+      "title": "BuildLab 2026",
+      "issuer": "Frontend Arena",
+      "type": "Participation",
+      "description": "Platform: Unstop",
+      "date": "",
+      "imageUrl": "/images/certificates/buildlab.webp",
+      "credentialUrl": ""
+    },
+    {
+      "id": "cert-02",
+      "title": "Innovate — Online Hackathon",
+      "issuer": "Aveeranex (OPC) Private Limited",
+      "type": "Participation",
+      "description": "Platform: Unstop",
+      "date": "",
+      "imageUrl": "/images/certificates/innovate-online.webp",
+      "credentialUrl": ""
+    },
+    {
+      "id": "cert-01",
+      "title": "INFRASHIFT Hackathon",
+      "issuer": "Infrasity",
+      "type": "Participation",
+      "description": "Platform: Unstop",
+      "date": "",
+      "imageUrl": "/images/certificates/infrashift.webp",
+      "credentialUrl": ""
+    }
+  ]
+}

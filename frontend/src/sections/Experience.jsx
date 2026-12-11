@@ -1,11 +1,11 @@
 import SectionHeading from '../components/SectionHeading';
 import { usePortfolio } from '../context/PortfolioContext';
 export default function Experience() {
-    const { experience } = usePortfolio();
-    return <section id="experience" className="container section compact-section"><SectionHeading number="04" label="EXPERIENCE" title="The journey so far."/>
-  {experience.length ? <div className="timeline">
+  const { experience } = usePortfolio();
+  return <section id="experience" className="container section compact-section"><SectionHeading number="04" label="EXPERIENCE" title="The journey so far." />
+    {experience.length ? <div className="timeline">
       {experience.map((item, i) => <article key={item.id || i} className="timeline-entry">
-        <div className="timeline-dot"/>
+        <div className="timeline-dot" />
         <p className="eyebrow">
           {item.startDate || item.period || ''}
           {item.endDate ? ` — ${item.endDate}` : ''}

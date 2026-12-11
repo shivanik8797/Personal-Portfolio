@@ -22,49 +22,69 @@ const ManageExperience = lazy(() => import('./admin/ManageExperience'));
 const ManageEducation = lazy(() => import('./admin/ManageEducation'));
 const ManageCertificates = lazy(() => import('./admin/ManageCertificates'));
 const Messages = lazy(() => import('./admin/Messages'));
-function PublicLayout() { const [command, setCommand] = useState(false); const location = useLocation(); useEffect(() => { const listener = e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
-    e.preventDefault();
-    setCommand(v => !v);
-} }; window.addEventListener('keydown', listener); return () => window.removeEventListener('keydown', listener); }, []); useEffect(() => { if (location.hash) {
-    const frame = requestAnimationFrame(() => document.getElementById(location.hash.slice(1))?.scrollIntoView());
-    return () => cancelAnimationFrame(frame);
-} window.scrollTo({ top: 0, behavior: 'instant' }); }, [location.pathname, location.hash]); useEffect(() => { track('page_view', location.pathname); }, [location.pathname]); return <>
+function PublicLayout() {
+  const [command, setCommand] = useState(false);
+  const location = useLocation();
+  useEffect(() => {
+    const listener = e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setCommand(v => !v);
+      }
+    };
+    window.addEventListener('keydown', listener);
+    return () => window.removeEventListener('keydown', listener);
+  }, []);
+  useEffect(() => {
+    if (location.hash) {
+      const frame = requestAnimationFrame(() => document.getElementById(location.hash.slice(1))?.scrollIntoView());
+      return () => cancelAnimationFrame(frame);
+    }
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [location.pathname, location.hash]);
+  useEffect(() => {
+    track('page_view', location.pathname);
+  }, [location.pathname]);
+  return <>
     <a className="skip-link" href="#main-content">Skip to content</a>
     <ScrollProgress />
-    <Navbar onCommand={() => setCommand(true)}/>
+    <Navbar onCommand={() => setCommand(true)} />
     <main id="main-content" tabIndex={-1}>
       <Suspense fallback={<div className="container page">
-          <Loader />
-        </div>}>
+        <Loader />
+      </div>}>
         <Outlet />
       </Suspense>
     </main>
     <Footer />
-    <CommandPalette open={command} onClose={() => setCommand(false)}/>
-  </>; }
-export default function App() { return <Suspense fallback={<div className="container page">
-      <Loader />
-    </div>}>
+    <CommandPalette open={command} onClose={() => setCommand(false)} />
+  </>;
+}
+export default function App() {
+  return <Suspense fallback={<div className="container page">
+    <Loader />
+  </div>}>
     <Routes>
       <Route element={<PublicLayout />}>
-        <Route index element={<Home />}/>
-        <Route path="projects" element={<AllProjects />}/>
-        <Route path="projects/:slug" element={<ProjectDetails />}/>
-        <Route path="resume" element={<Resume />}/>
-        <Route path="*" element={<NotFound />}/>
+        <Route index element={<Home />} />
+        <Route path="projects" element={<AllProjects />} />
+        <Route path="projects/:slug" element={<ProjectDetails />} />
+        <Route path="resume" element={<Resume />} />
+        <Route path="*" element={<NotFound />} />
       </Route>
-      <Route path="admin/login" element={<AdminLogin />}/>
+      <Route path="admin/login" element={<AdminLogin />} />
       <Route element={<ProtectedRoute />}>
         <Route path="admin" element={<AdminLayout />}>
-          <Route index element={<Dashboard />}/>
-          <Route path="projects" element={<ManageProjects />}/>
-          <Route path="profile" element={<ManageProfile />}/>
-          <Route path="skills" element={<ManageSkills />}/>
-          <Route path="experience" element={<ManageExperience />}/>
-          <Route path="education" element={<ManageEducation />}/>
-          <Route path="certificates" element={<ManageCertificates />}/>
-          <Route path="messages" element={<Messages />}/>
+          <Route index element={<Dashboard />} />
+          <Route path="projects" element={<ManageProjects />} />
+          <Route path="profile" element={<ManageProfile />} />
+          <Route path="skills" element={<ManageSkills />} />
+          <Route path="experience" element={<ManageExperience />} />
+          <Route path="education" element={<ManageEducation />} />
+          <Route path="certificates" element={<ManageCertificates />} />
+          <Route path="messages" element={<Messages />} />
         </Route>
       </Route>
     </Routes>
-  </Suspense>; }
+  </Suspense>;
+}

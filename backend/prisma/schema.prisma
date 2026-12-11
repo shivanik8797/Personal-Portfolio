@@ -1,1 +1,112 @@
-// Placeholder: implementation pending.
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Profile {
+  id              String     @id
+  name            String     @default("")
+  headline        String     @default("")
+  bio             String     @default("")
+  about           String     @default("")
+  location        String     @default("")
+  availability    String     @default("")
+  githubUrl       String     @default("")
+  linkedinUrl     String     @default("")
+  email           String     @default("")
+  photoUrl        String     @default("")
+  resumeUrl       String     @default("")
+}
+
+model Project {
+  id              String     @id @default(cuid())
+  slug            String     @unique
+  title           String     @default("")
+  description     String     @default("")
+  category        String     @default("")
+  technologies    String[]   @default([])
+  githubUrl       String     @default("")
+  liveUrl         String     @default("")
+  imageUrl        String     @default("")
+  featured        Boolean    @default(false)
+  problem         String     @default("")
+  solution        String     @default("")
+  contribution    String     @default("")
+  architecture    String     @default("")
+  outcome         String     @default("")
+  screenshots     String[]   @default([])
+  ownership       String     @default("")
+  displayOrder    String     @default("")
+  sortOrder       Int        @default(9999)
+}
+
+model Skill {
+  id              String     @id @default(cuid())
+  name            String     @default("")
+  category        String     @default("")
+  sortOrder       Int        @default(9999)
+}
+
+model Experience {
+  id              String     @id @default(cuid())
+  title           String     @default("")
+  organization    String     @default("")
+  startDate       String     @default("")
+  endDate         String     @default("")
+  description     String     @default("")
+  sortOrder       Int        @default(9999)
+}
+
+model Education {
+  id              String     @id @default(cuid())
+  title           String     @default("")
+  institution     String     @default("")
+  startDate       String     @default("")
+  endDate         String     @default("")
+  description     String     @default("")
+  sortOrder       Int        @default(9999)
+}
+
+model Certificate {
+  id              String     @id @default(cuid())
+  title           String     @default("")
+  issuer          String     @default("")
+  type            String     @default("")
+  description     String     @default("")
+  date            String     @default("")
+  credentialUrl   String     @default("")
+  imageUrl        String     @default("")
+  sortOrder       Int        @default(9999)
+}
+
+model Admin {
+  id              String     @id @default(cuid())
+  email           String     @unique
+  passwordHash    String
+  tokenVersion    Int        @default(0)
+}
+
+model Message {
+  id              String     @id @default(cuid())
+  name            String
+  email           String
+  subject         String
+  message         String
+  read            Boolean    @default(false)
+  createdAt       DateTime   @default(now())
+
+  @@index([createdAt])
+}
+
+model AnalyticsEvent {
+  id              String     @id @default(cuid())
+  type            String
+  path            String
+  createdAt       DateTime   @default(now())
+
+  @@index([type])
+}

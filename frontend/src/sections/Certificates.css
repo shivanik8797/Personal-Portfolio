@@ -1,0 +1,18 @@
+/* Scoped additions: preserve the global Premium Interactive Editorial theme. */
+.certificate-section .credential-count { color: var(--muted); margin: 0 0 1rem; }
+.credential-controls { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
+.credential-search { display: flex; align-items: center; gap: .65rem; padding: .65rem .8rem; color: var(--muted); border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+.credential-search input { width: 100%; min-width: 0; color: inherit; background: transparent; border: 0; font: inherit; }
+.credential-preview, .credential-link { background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0; text-align: left; font: inherit; }
+.credential-preview img { display: block; }
+.credential-link { display: inline-flex; gap: .4rem; align-items: center; align-self: start; }
+.credential-more { display: flex; justify-content: center; margin-top: 1.5rem; }
+.credential-expand { border: 1px solid var(--border); border-radius: 10px; padding: .75rem 1.2rem; background: var(--surface); color: var(--accent); font: inherit; cursor: pointer; }
+.credential-dialog { width: min(94vw, 1050px); max-height: 94vh; padding: 1rem; margin: auto; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: auto; }
+.credential-dialog::backdrop { background: rgba(0,0,0,.82); }
+.credential-dialog-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.credential-dialog-header button { display: grid; place-items: center; flex: 0 0 44px; height: 44px; border: 1px solid var(--border); border-radius: 10px; background: transparent; color: var(--accent); cursor: pointer; }
+.credential-dialog img { width: 100%; max-height: 75vh; object-fit: contain; display: block; }
+.credential-dialog p { color: var(--muted); margin-top: .75rem; }
+.certificate-section button:focus-visible, .credential-search:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 600px) { .credential-search { width: 100%; } }

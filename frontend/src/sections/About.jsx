@@ -1,37 +1,32 @@
-import { ArrowUpRight, Github, Layers3, UserRound } from 'lucide-react';
+import { ArrowUpRight, GraduationCap, MapPin, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SectionHeading from '../components/SectionHeading';
 import { usePortfolio } from '../context/PortfolioContext';
 import { safeUrl } from '../data/portfolio';
-export default function About() { const { profile } = usePortfolio(); return <section className="container section" id="about">
-    <SectionHeading number="01" label="ABOUT" title="Curiosity meets code." description="A little about the person behind the projects."/>
-    <div className="about-grid">
-      <article className="panel portrait">
-        {safeUrl(profile.photoUrl) ? <img src={safeUrl(profile.photoUrl)} alt={profile.name} loading="lazy"/> : <div className="portrait-mark">
-          <span>SK.</span>
-          <small>PERSONAL BRAND</small>
-        </div>}
-        <div className="portrait-caption"><UserRound size={17}/> {profile.name}</div>
-      </article>
-      <article className="panel about-story">
-        <span className="eyebrow">THE PERSON</span>
-        <h3>Building with purpose.</h3>
-        <p>
-          {profile.bio}
-        </p>
-        <Link to="/#contact" className="inline-link">Let's connect <ArrowUpRight size={16}/></Link>
-      </article>
-      <div className="about-side">
-        <article className="panel mini-panel">
-          <Github size={22}/>
-          <h3>Open work</h3>
-          <a href={safeUrl(profile.githubUrl)} target="_blank" rel="noreferrer" className="inline-link">GitHub profile <ArrowUpRight size={15}/></a>
-        </article>
-        <article className="panel mini-panel">
-          <Layers3 size={22}/>
-          <h3>Project-first</h3>
-          <Link to="/projects" className="inline-link">See the work <ArrowUpRight size={15}/></Link>
-        </article>
+
+export default function About() {
+  const { profile, education } = usePortfolio();
+  const degree = education[0];
+  return (
+    <section className="container section" id="about">
+      <SectionHeading number="02" label="BEHIND THE WORK" title="Curiosity meets code." />
+      <div className="editorial-about">
+        <figure className="about-photo">
+          {safeUrl(profile.photoUrl) ? <img src={safeUrl(profile.photoUrl)} alt={profile.name} loading="lazy" /> : <span className="portrait-initials">SK.</span>}
+          <figcaption>{profile.name.toUpperCase()} <span> / DEVELOPER</span></figcaption>
+        </figure>
+        <div className="editorial-story">
+          <span className="eyebrow accent">01 / MY APPROACH</span>
+          <h3>Building with purpose.<br />Learning without limits.</h3>
+          <p>{profile.about || profile.bio}</p>
+          <div className="about-facts">
+            {degree && <div><GraduationCap size={22} /><strong>{degree.title}</strong><span>{degree.organization || degree.institution}</span></div>}
+            <div><Sparkles size={22} /><strong>AI & full-stack</strong><span>Intelligent applications and thoughtful interfaces</span></div>
+            {profile.location && <div><MapPin size={22} /><strong>{profile.location}</strong><span>Open to collaboration</span></div>}
+          </div>
+          <Link to="/#contact" className="inline-link">Let’s connect <ArrowUpRight size={17} /></Link>
+        </div>
       </div>
-    </div>
-  </section>; }
+    </section>
+  );
+}

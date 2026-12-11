@@ -8,14 +8,15 @@ import App from './App';
 import './styles/theme.css';
 import './styles/globals.css';
 import './styles/animations.css';
+import './styles/cinematic.css';
 createRoot(document.getElementById('root')).render(<React.StrictMode>
-    <BrowserRouter>
-      <ThemeProvider>
-        <AuthProvider>
-          <PortfolioProvider>
-            <App />
-          </PortfolioProvider>
-        </AuthProvider>
-      </ThemeProvider>
-    </BrowserRouter>
-  </React.StrictMode>);
+  <BrowserRouter>
+    <ThemeProvider>
+      <AuthProvider>
+        <PortfolioProvider>
+          <App />
+        </PortfolioProvider>
+      </AuthProvider>
+    </ThemeProvider>
+  </BrowserRouter>
+</React.StrictMode>);

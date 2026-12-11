@@ -35,12 +35,12 @@ Send `Authorization: Bearer <token>` for every protected request. Return 401 for
 
 ## Field schemas
 
-- Profile: `name`, `headline`, `bio`, `email`, `githubUrl`, `linkedinUrl`, `photoUrl`, `resumeUrl` (strings, optional empty strings except name).
-- Project: `id`, `slug` (unique URL-safe slug), `title`, `description`, `category`, `technologies` (string array), `githubUrl`, `liveUrl`, `imageUrl`, `featured` (boolean), `problem`, `solution`, `contribution`, `architecture`, `outcome`. All other values are strings. Title, slug, description, category required.
+- Profile: `name`, `headline`, `bio`, `about`, `location`, `availability`, `email`, `githubUrl`, `linkedinUrl`, `photoUrl`, `resumeUrl` (strings, optional empty strings except name).
+- Project: `id`, `slug` (unique URL-safe slug), `title`, `description`, `category`, `technologies` (string array), `githubUrl`, `liveUrl`, `imageUrl`, `featured` (boolean), `problem`, `solution`, `contribution`, `architecture`, `outcome`, `ownership` (string), `displayOrder` (numeric string), `screenshots` (array of safe asset URL strings). All other values are strings. Title, slug, description, category required.
 - Skill: `id`, `name`, `category` (required strings except id).
 - Experience: `id`, `title`, `organization`, `startDate`, `endDate`, `description` (strings); title, organization, startDate required.
 - Education: `id`, `title`, `institution`, `startDate`, `endDate`, `description` (strings); title and institution required.
-- Certificate: `id`, `title`, `issuer`, `date`, `imageUrl`, `credentialUrl` (strings); title and issuer required.
+- Certificate: `id`, `title`, `issuer`, `type`, `description`, `date`, `imageUrl`, `credentialUrl` (strings); title and issuer required.
 - Message: `id`, `name`, `email`, `subject`, `message`, `read` (boolean), `createdAt` (ISO date/time). Name, email, subject, message required.
 
 Use strings for editable dates (including `Present`) or map validated database date fields to the above response format. Optional strings can be empty. Asset URL fields accept HTTPS URLs or app-relative `/images/...` and `/resume/...` paths. Implement server-side URL validation. Analytics must not record the contact payload or personal identifiers. Resume analytics counts link activations, not confirmed downloads. Public GitHub statistics are fetched separately by the frontend.
