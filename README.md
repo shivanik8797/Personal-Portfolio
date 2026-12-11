@@ -1,4 +1,13 @@
 # Shivani Kumari — Personal Portfolio
+## Live Demo
+
+Explore my fully deployed personal portfolio website.
+
+[Visit Live Portfolio](https://personal-portfolio-woad-eight-27.vercel.app/)
+
+## Source Code
+
+[GitHub Repository](https://github.com/shivanik8797/Personal-Portfolio)
 
 **Full-Stack Developer · Aspiring AI/ML Engineer**
 
